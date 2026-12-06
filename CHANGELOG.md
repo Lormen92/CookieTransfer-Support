@@ -1,10 +1,8 @@
 # Changelog
 
-## [2.1.0] - 6 dicembre 2026
+## [2.1.0] - 2026-12-06
 
-Prima versione ufficiale di Cookie Transfer.
-
----
-
-**Licenza:** MIT  
-**Sviluppatore:** Lormen92
+### Added
+- First public release.
+- Cookie management functionality.
+- Chrome extension interface.
