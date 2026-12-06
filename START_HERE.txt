@@ -1,0 +1,132 @@
+📚 Cookie Transfer – Cartella Documenti
+========================================
+
+Questa cartella contiene tutta la documentazione ufficiale di Cookie Transfer.
+
+La documentazione verrà ospitata nel repository pubblico:
+📍 GitHub: github.com/Lormen92/CookieTransfer-Support
+
+🎯 PER INIZIARE SUBITO
+======================
+
+1️⃣  Se stai usando Cookie Transfer:
+   → Leggi: README.md
+   → Domande? Consulta: FAQ.md
+
+2️⃣  Se vuoi pubblicare su Chrome Web Store:
+   → Obbligatorio: PRIVACY_POLICY.md
+   → Raccomandato: TERMS_OF_SERVICE.md
+   → Include: LICENSE
+
+3️⃣  Se trovi un bug o vuoi suggerire una funzionalità:
+   → Leggi: CONTRIBUTING.md
+   → Apri un issue: https://github.com/Lormen92/CookieTransfer-Support/issues
+
+4️⃣  Se sei uno sviluppatore:
+   → Consulta: CHANGELOG.md (storia del progetto)
+   → Linee guida: CONTRIBUTING.md
+   → Navigazione completa: INDEX.md
+
+📄 INDICE DOCUMENTI
+===================
+
+PRIVACY_POLICY.md      (13.6 KB)  - Informativa privacy (IT/EN)
+                                    Obbligatorio per Chrome Web Store
+
+TERMS_OF_SERVICE.md    (11.3 KB)  - Termini di utilizzo (IT/EN)
+                                    Raccomandato per Chrome Web Store
+
+LICENSE                (1.1 KB)   - Licenza MIT
+
+README.md              (3.8 KB)   - Panoramica generale (IT/EN)
+                                   Perfetto per nuovi utenti
+
+FAQ.md                 (19.8 KB)  - Domande frequenti (IT/EN)
+                                   ~50 D&R su usi e funzionalità
+
+CONTRIBUTING.md        (8.0 KB)   - Come contribuire (IT/EN)
+                                   Segnalazioni di bug e suggerimenti
+
+CHANGELOG.md           (5.8 KB)   - Cronologia versioni (IT/EN)
+                                   Storia e aggiornamenti del progetto
+
+INDEX.md               (9.8 KB)   - Indice completo (IT/EN)
+                                   Navigazione completa di tutti i doc
+
+🌍 LINGUE SUPPORTATE
+====================
+
+Tutti i documenti includono:
+  🇮🇹 Italiano (sezione primaria)
+  🇬🇧 English (sezione secondaria)
+
+📊 STATISTICHE
+==============
+
+Totale documenti:    8 file
+Dimensione totale:   ~74 KB
+Lingue:              2 (Italiano, English)
+Data creazione:      6 dicembre 2026
+Versione:            1.0
+
+🎓 GUIDA RAPIDA
+===============
+
+Utenti Nuovi:
+  1. README.md
+  2. FAQ.md (se hai domande)
+  3. PRIVACY_POLICY.md (aspetti legali)
+
+Sviluppatori:
+  1. CONTRIBUTING.md (come contattarci)
+  2. CHANGELOG.md (storia del progetto)
+  3. INDEX.md (navigazione completa)
+
+Pubblicazione Chrome Web Store:
+  1. PRIVACY_POLICY.md ✅ OBBLIGATORIO
+  2. TERMS_OF_SERVICE.md ⚠️ RACCOMANDATO
+  3. LICENSE ✅ RICHIESTO
+  4. README.md ✅ CONSIGLIATO
+
+🔗 LINK UTILI
+=============
+
+GitHub Support (Bug Report & Feedback):
+https://github.com/Lormen92/CookieTransfer-Support
+
+GitHub Issues (Segnalazioni):
+https://github.com/Lormen92/CookieTransfer-Support/issues
+
+Chrome Web Store:
+https://chromewebstore.google.com
+
+Repository Sorgente:
+Privato (Lormen92/CookieTransfer - solo sviluppatore)
+
+⚠️ IMPORTANTE
+=============
+
+✓ Questo è il repository di DOCUMENTAZIONE
+✓ Il codice sorgente è privato
+✓ NON accettiamo pull requests per il codice
+✓ Puoi segnalare bug via GitHub Issues
+✓ Puoi suggerire funzionalità via GitHub Issues
+
+✅ Come usare questi documenti:
+
+1. Personale: Leggi per capire il progetto
+2. Legale: Includi in pubblicazioni ufficiali
+3. Web: Esponi su sito/documentazione online
+4. Gestione: Mantieni aggiornato con il progetto
+
+🚀 PROSSIMI STEP
+================
+
+1. Leggi INDEX.md per la navigazione completa
+2. Scegli il documento più rilevante per il tuo caso
+3. Se hai domande, consulta FAQ.md
+4. Per segnalazioni, apri un GitHub Issue
+
+---
+
+© 2026 Cookie Transfer. Tutti i diritti riservati.
